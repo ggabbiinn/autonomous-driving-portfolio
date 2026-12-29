@@ -1,7 +1,7 @@
 # 2025 Kookmin University Autonomous Driving Challenge
 
 <img width="1267" height="713" alt="image" src="https://github.com/user-attachments/assets/331f720a-db1f-4f62-822e-650a630143e4" />
-결과물 영상 첨부
+주행 영상
 https://youtu.be/jk40zuZ4OJU
 
 ## 1. Project Overview
