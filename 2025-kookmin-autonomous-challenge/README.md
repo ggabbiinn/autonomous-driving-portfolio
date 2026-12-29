@@ -1,5 +1,8 @@
 # 2025 Kookmin University Autonomous Driving Challenge
 
+결과물 영상 첨부
+https://youtu.be/jk40zuZ4OJU
+
 ## 1. Project Overview
 
 ROS 및 시뮬레이션 환경에서 카메라와 LiDAR 데이터를 활용해 자율주행 기능을 구현한 팀 프로젝트입니다.
