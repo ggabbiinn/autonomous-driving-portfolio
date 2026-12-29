@@ -1,6 +1,7 @@
 # 2024 3D LiDAR-based Cone Detection
 
 ## Project Overview
+<img width="1722" height="966" alt="image" src="https://github.com/user-attachments/assets/c272f6bf-7bc3-43f5-b1c8-51b4332e75b2" />
 2024 대학생 창작모빌리티 대회에서 3D LiDAR 센서의 Point Cloud 데이터를 활용한 라바콘 인지 프로젝트에 참여했습니다.
 
 PCL(Point Cloud Library)을 활용하여 Point Cloud를 군집화하고, 객체의 중심 좌표와 공간적 위치 관계를 바탕으로 라바콘 후보를 분류하는 알고리즘 개발에 참여했습니다.
