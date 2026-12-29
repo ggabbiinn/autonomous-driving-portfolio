@@ -1,4 +1,4 @@
-# Autonomous Driving Portfolio
+# Portfolio
 
 안녕하세요. 기계시스템공학을 전공하며 자율주행 및 로보틱스 분야에 관심을 가지고 프로젝트를 수행해 온 황가빈입니다.
 
