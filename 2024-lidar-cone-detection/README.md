@@ -19,7 +19,7 @@ PCL(Point Cloud Library)을 활용하여 Point Cloud를 군집화하고, 객체�
 - 군집의 위치 및 거리 정보를 바탕으로 라바콘 후보의 ID를 부여
 
 ## Challenges
-
+<img width="1912" height="961" alt="image" src="https://github.com/user-attachments/assets/805eee1c-0399-46e6-bdd7-eaaf28ca3d1d" />
 3D LiDAR를 통해 수집한 Point Cloud 데이터에는 라바콘뿐만 아니라 바닥과 주변 환경에서 발생한 포인트들도 함께 포함되어 있었습니다.
 
 이로 인해 라바콘과 관련 없는 포인트들이 군집화 과정에서 불필요한 클러스터로 생성되는 문제가 발생했습니다. 특히 실제 라바콘에 해당하는 포인트와 주변 노이즈를 구분하고, 의미 있는 군집만 추출하는 과정에 많은 시간과 반복적인 조정이 필요했습니다.
