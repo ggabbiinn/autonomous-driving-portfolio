@@ -24,6 +24,7 @@
 ### 1. 3D LiDAR-based Cone Detection
 **2024 대학생 창작모빌리티 대회**
 
+[프로젝트 자세히 보기](./2024-lidar-cone-detection)
 - 3D LiDAR Point Cloud를 활용한 라바콘 인지 프로젝트
 - PCL 기반 Euclidean Clustering을 이용한 Point Cloud 군집화
 - 클러스터 중심 좌표 및 거리 계산
@@ -36,6 +37,7 @@
 ### 2. Camera-LiDAR-based Autonomous Driving
 **2025 국민대학교 자율주행 챌린지**
 
+[프로젝트 자세히 보기](./2025-kookmin-autonomous-challenge)
 - 카메라와 LiDAR 센서를 활용한 시뮬레이션 기반 자율주행 시스템 개발
 - HSV 색상 공간 기반 신호등 및 라바콘 인식
 - Bird's-eye View 변환 및 영상처리 기반 차선 인식
@@ -50,6 +52,7 @@
 ### 3. AWS DeepRacer Reinforcement Learning
 **2025 교내 AWS 자율주행 대회**
 
+[프로젝트 자세히 보기](./2025-aws-deepracer)
 - AWS DeepRacer를 활용한 강화학습 기반 자율주행 실습
 - 제공된 Reward Function 예제 코드 분석 및 수정
 - 트랙 중심선 유지, 주행 방향, 속도 및 조향각을 고려한 보상 조건 조정
@@ -63,6 +66,7 @@
 ### 4. Raspberry Pi-based Autonomous Driving
 **2025 자율주행 해커톤**
 
+[프로젝트 자세히 보기](./2025-autonomous-driving-hackathon)
 - Raspberry Pi가 장착된 Xycar를 활용한 실차 자율주행 프로젝트
 - 제공된 미션별 기본 예제 코드를 분석하고 수정하며 주행 알고리즘 개선
 - OpenCV 기반 차선 인식 및 영상 전처리
