@@ -20,9 +20,11 @@ PCL(Point Cloud Library)을 활용하여 Point Cloud를 군집화하고, 객체�
 
 ## Challenges
 <img width="1912" height="961" alt="image" src="https://github.com/user-attachments/assets/805eee1c-0399-46e6-bdd7-eaaf28ca3d1d" />
-3D LiDAR로 수집한 Point Cloud 데이터에는 라바콘뿐만 아니라 바닥과 주변 환경의 포인트도 포함되어 있어, 라바콘과 관련 없는 포인트들이 불필요한 클러스터로 생성되는 문제가 있었습니다. 이에 의미 있는 객체 후보를 구분하기 위해 PCL 기반의 Point Cloud 군집화 및 필터링 과정을 적용했습니다.
+3D LiDAR로 수집한 Point Cloud 데이터에는 라바콘뿐만 아니라 바닥과 주변 환경의 포인트도 포함되어 있어, 라바콘과 관련 없는 포인트들이 불필요한 클러스터로 생성되는 문제가 있었습니다. 이를 개선하기 위해 지면 제거와 Point Cloud 군집화 과정을 적용했습니다.
 
-먼저 KdTree 기반 근접 탐색과 Euclidean Clustering 알고리즘을 활용하여 포인트 간 거리 관계에 따라 군집을 추출하고, 최소·최대 포인트 수 조건을 설정하여 클러스터를 제한했습니다. 이후 Centroid 계산을 통해 각 클러스터의 중심 좌표를 구하고, LiDAR 원점으로부터의 거리를 계산했습니다. 1m 이내의 클러스터를 제외한 뒤 나머지 클러스터를 거리순으로 정렬하여 라바콘 후보를 구분하는 작업에 참여했습니다.
+먼저 LPR(Lowest Point Representative) 기반 초기 지면 후보 추출과 SVD 기반 평면 추정을 통해 지면 평면을 계산하고, 평면과 각 포인트 사이의 거리 조건을 이용해 지면과 비지면 포인트를 분리했습니다.
+
+이후 KdTree 기반 근접 탐색과 Euclidean Clustering 알고리즘을 적용하여 비지면 포인트를 군집화하고, 클러스터의 최소·최대 포인트 수를 기준으로 객체 후보를 추출했습니다. 또한 Centroid 계산을 통해 각 클러스터의 중심 좌표와 LiDAR 원점으로부터의 거리를 구하고, 거리 조건을 적용해 라바콘 후보를 구분하는 작업에 참여했습니다.
 
 ## Technologies
 - C++
